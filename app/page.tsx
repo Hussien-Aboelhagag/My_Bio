@@ -98,7 +98,7 @@ export default function Portfolio() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => window.open("https://drive.google.com/file/d/1Tv1JJ56YYDoUaYNKP8rJWgi8oVFvJl4W/view?usp=drive_link", "_blank")}
+                  onClick={() => window.open("https://drive.google.com/file/d/1F-mkVpZL9vjce8BSPFaGxg2pDVYndyzV/view?usp=sharing", "_blank")}
                   className="border border-red-500 text-red-500 hover:bg-red-500 hover:text-white px-8 py-3 text-lg rounded"
                 >
                   Resume
